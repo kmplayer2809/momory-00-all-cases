@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "momory": {
+      "command": "uv",
+      "args": ["run", "--directory", "<path to>/sf_invest-momory/backend", "--extra", "mcp", "python", "-m", "app.mcp_server"],
+      "env": {
+        "MOMORY_URL": "https://<momory api>",
+        "MOMORY_TOKEN": "<token from POST /auth/login>"
+      }
+    }
+  }
+}

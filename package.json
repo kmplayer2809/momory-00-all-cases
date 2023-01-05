@@ -1,0 +1,19 @@
+{
+  "name": "fee-service",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Phí và khuyến mãi của ví (demo MoMory)",
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/pg": "^8.10.9",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  }
+}

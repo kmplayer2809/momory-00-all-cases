@@ -1,0 +1,7 @@
+{
+  "page_title": "Thanh toán đơn hàng",
+  "qr_alt": "Mã QR thanh toán",
+  "scan_hint": "Mở ví và quét mã QR để thanh toán",
+  "pay_button": "Thanh toán",
+  "expired": "Mã QR đã hết hạn, vui lòng tải lại trang"
+}
