@@ -1,0 +1,31 @@
+<?php
+declare(strict_types=1);
+
+namespace WalletDemo\Qr;
+
+use InvalidArgumentException;
+
+/** Kiểm tra chuỗi QR khi khách quét: đúng chữ ký, đúng tiền tố của ví. */
+final class Validator
+{
+    public function __construct(private Config $config, private string $secret)
+    {
+    }
+
+    /** @return array{merchant_id: string, order_id: string, amount_vnd: int} */
+    public function check(string $payload): array
+    {
+        $parts = explode('|', $payload);
+        $sig = (string) array_pop($parts);
+        $expected = substr(hash_hmac('sha256', implode('|', $parts), $this->secret), 0, 16);
+        if (!hash_equals($expected, $sig)) {
+            throw new InvalidArgumentException('QR sai chữ ký');
+        }
+        [$prefix, $merchantId, $orderId, $amount] = $parts + [null, null, null, null];
+        if ($prefix !== $this->config->string('QR_PREFIX')) {
+            throw new InvalidArgumentException('QR không phải của ví');
+        }
+
+        return ['merchant_id' => (string) $merchantId, 'order_id' => (string) $orderId, 'amount_vnd' => (int) $amount];
+    }
+}
