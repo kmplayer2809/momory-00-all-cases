@@ -1,0 +1,11 @@
+// Tính phí giao dịch theo kênh: phí cố định + phần trăm, làm tròn 100đ.
+import { currentFees } from "./feeTable";
+
+export async function feeFor(channel: string, amountVnd: number): Promise<number> {
+  const rule = (await currentFees()).get(channel);
+  if (!rule) {
+    return 0;
+  }
+  const raw = rule.fixedVnd + (amountVnd * rule.percent) / 100;
+  return Math.round(raw / 100) * 100;
+}
