@@ -9,3 +9,7 @@ export async function feeFor(channel: string, amountVnd: number): Promise<number
   const raw = rule.fixedVnd + (amountVnd * rule.percent) / 100;
   return Math.round(raw / 100) * 100;
 }
+
+
+// == ghi chú thay đổi ==
+// - Log kênh không có trong bảng phí
