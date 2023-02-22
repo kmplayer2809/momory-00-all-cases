@@ -16,3 +16,7 @@ export function remindersDue(line: CreditLine, dueDate: Date, today: Date): Chan
   const days = Math.round((today.getTime() - dueDate.getTime()) / 86_400_000);
   return REMINDER_DAYS.includes(days) ? [channelFor(days)] : [];
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm kênh gọi điện cho nợ quá 7 ngày
