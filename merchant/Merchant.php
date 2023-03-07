@@ -27,3 +27,7 @@ final class Merchant
         return new self($this->id, $this->name, self::SUSPENDED, $this->dailyLimitVnd);
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Chuẩn hoá tên doanh nghiệp
