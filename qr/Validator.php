@@ -29,3 +29,7 @@ final class Validator
         return ['merchant_id' => (string) $merchantId, 'order_id' => (string) $orderId, 'amount_vnd' => (int) $amount];
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm kiểu trả về cho Generator
