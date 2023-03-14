@@ -13,3 +13,4 @@ export async function feeFor(channel: string, amountVnd: number): Promise<number
 
 // == ghi chú thay đổi ==
 // - Log kênh không có trong bảng phí
+// - Làm tròn phí theo quy định mới
