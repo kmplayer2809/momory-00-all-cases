@@ -5,7 +5,8 @@
   "description": "Phí và khuyến mãi của ví (demo MoMory)",
   "scripts": {
     "build": "tsc -p .",
-    "test": "vitest run"
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "pg": "^8.11.3"
