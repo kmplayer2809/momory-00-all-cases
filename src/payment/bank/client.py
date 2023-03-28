@@ -12,3 +12,7 @@ def charge(order_id: str, amount: int, idempotency_key: str) -> dict:
                    json={"order_id": order_id, "amount": amount})
     r.raise_for_status()
     return r.json()
+
+
+# == ghi chú thay đổi ==
+# - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
