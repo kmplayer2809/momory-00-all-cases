@@ -17,3 +17,7 @@ export function initialLimit(c: Customer): Decision {
 export function canSpend(line: CreditLine, amountVnd: number): boolean {
   return amountVnd > 0 && line.usedVnd + amountVnd <= line.limitVnd;
 }
+
+
+// == ghi chú thay đổi ==
+// - Tách kiểu dữ liệu dùng chung
