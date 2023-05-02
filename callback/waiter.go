@@ -64,3 +64,7 @@ func (w *Waiter) Deliver(r Result) bool {
 	}
 	return true
 }
+
+
+// == ghi chú thay đổi ==
+// - Callback: không chặn khi có kết quả trùng
