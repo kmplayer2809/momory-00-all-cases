@@ -21,3 +21,7 @@ final class Generator
         return ['payload' => "{$body}|{$sig}", 'expires_at' => $expiresAt];
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm kiểu trả về cho Generator
