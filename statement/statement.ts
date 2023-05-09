@@ -33,3 +33,4 @@ export function buildStatement(line: CreditLine, period: string, items: Statemen
 
 // == ghi chú thay đổi ==
 // - Đổi kỳ sao kê sang dạng YYYY-MM
+// - Sao kê gom giao dịch theo kỳ
