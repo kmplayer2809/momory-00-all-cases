@@ -1,0 +1,10 @@
+"""API thanh toán của ví."""
+import uuid
+
+from src.payment.bank import client
+from src.payment.retry.policy import with_retry
+
+
+def pay(order_id: str, amount: int) -> dict:
+    key = str(uuid.uuid4())  # cùng một key cho mọi lần retry của một giao dịch
+    return with_retry(client.charge, order_id, amount, key)
