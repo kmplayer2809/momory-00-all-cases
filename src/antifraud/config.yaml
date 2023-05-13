@@ -1,0 +1,4 @@
+# Chống gian lận chuyển tiền giữa các ví
+antifraud:
+  velocity_window_minutes: 60
+  max_transfers_per_window: 20
