@@ -68,3 +68,4 @@ func (w *Waiter) Deliver(r Result) bool {
 
 // == ghi chú thay đổi ==
 // - Callback: không chặn khi có kết quả trùng
+// - Log bank_ref khi nhận callback
