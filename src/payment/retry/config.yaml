@@ -2,3 +2,7 @@
 retry:
   max_retries: 3
   backoff_seconds: 5
+
+
+# == ghi chú thay đổi ==
+# - Ghi chú cửa sổ idempotency của ngân hàng X
