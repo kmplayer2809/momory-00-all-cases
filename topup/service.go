@@ -39,3 +39,7 @@ func Create(ctx context.Context, bank Bank, o Order) (Order, error) {
 	}
 	return o, nil
 }
+
+
+// == ghi chú thay đổi ==
+// - Chuẩn hoá thông báo lỗi nạp tiền
