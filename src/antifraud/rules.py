@@ -19,3 +19,7 @@ def flag(transfers: list[dict], wallet_id: str, now) -> list[str]:
     if too_many_transfers(transfers, wallet_id, now):
         reasons.append("velocity")
     return reasons
+
+
+# == ghi chú thay đổi ==
+# - Tách hàm đếm số lần chuyển
