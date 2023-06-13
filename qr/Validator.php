@@ -26,6 +26,10 @@ final class Validator
             throw new InvalidArgumentException('QR không phải của ví');
         }
 
+        if ((int) $amount > $this->config->int('QR_PER_TXN_MAX_VND')) {
+            throw new InvalidArgumentException('QR vượt hạn mức một giao dịch');
+        }
+
         return ['merchant_id' => (string) $merchantId, 'order_id' => (string) $orderId, 'amount_vnd' => (int) $amount];
     }
 }
