@@ -1,0 +1,5 @@
+{
+  "feeTableSource": "primary",
+  "cacheTtlSeconds": 0,
+  "roundingVnd": 100
+}
