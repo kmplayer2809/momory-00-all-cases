@@ -29,3 +29,7 @@ public class LedgerSyncJob {
         }
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm cảnh báo khi lô rỗng nhiều lần liên tiếp
