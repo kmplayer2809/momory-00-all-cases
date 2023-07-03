@@ -1,0 +1,4 @@
+# Đổi điểm lấy quà
+rewards:
+  redeem_hold_hours: 0
+  max_redeems_per_day: 5
