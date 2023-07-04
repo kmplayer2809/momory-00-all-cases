@@ -15,3 +15,7 @@ def with_retry(fn, *args, **kw):
             last = e
             time.sleep(CONFIG["backoff_seconds"])
     raise last
+
+
+# == ghi chú thay đổi ==
+# - Refactor client dùng chung httpx
