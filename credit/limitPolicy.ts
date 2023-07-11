@@ -1,10 +1,11 @@
 import { internalScore } from "./scoring";
 import type { CreditLine, Customer, Decision } from "./types";
+import limits from "./limits.json";
 
-// Hạn mức ví trả sau
-const DEFAULT_LIMIT_VND = 2_000_000;
-const MAX_LIMIT_VND = 10_000_000;
-const MIN_SCORE = 620;
+// Hạn mức ví trả sau: số liệu nằm trong credit/limits.json
+const DEFAULT_LIMIT_VND = limits.defaultLimitVnd;
+const MAX_LIMIT_VND = limits.maxLimitVnd;
+const MIN_SCORE = limits.minScore;
 
 export function initialLimit(c: Customer): Decision {
   const score = internalScore(c);
