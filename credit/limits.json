@@ -1,0 +1,5 @@
+{
+  "defaultLimitVnd": 2000000,
+  "maxLimitVnd": 10000000,
+  "minScore": 620
+}
