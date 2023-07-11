@@ -42,3 +42,7 @@ func (t *Transfer) Send(ctx context.Context, batchID string, orders []Order) err
 	}
 	return nil
 }
+
+
+// == ghi chú thay đổi ==
+// - Payout: bỏ lệnh chi số tiền không dương
