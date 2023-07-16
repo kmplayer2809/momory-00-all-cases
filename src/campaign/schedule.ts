@@ -7,3 +7,7 @@ export function activeAt(campaigns: Campaign[], now: Date): Campaign[] {
     (c) => isValid(c) && c.startsAt.slice(0, 10) <= day && day <= c.endsAt.slice(0, 10),
   );
 }
+
+
+// == ghi chú thay đổi ==
+// - Chọn chiến dịch giảm nhiều nhất theo kênh
