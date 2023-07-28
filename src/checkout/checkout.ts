@@ -14,3 +14,7 @@ export async function quote(order: Order, campaigns: Campaign[], now = new Date(
   const feeVnd = fee - discount;
   return { orderId: order.id, amountVnd: order.amountVnd, feeVnd, totalVnd: order.amountVnd + feeVnd };
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm kiểu Quote cho báo giá
