@@ -25,3 +25,7 @@ func Serve(srv *http.Server) {
 	log.Printf("settlement api lắng nghe ở %s", srv.Addr)
 	log.Fatal(srv.ListenAndServe())
 }
+
+
+// == ghi chú thay đổi ==
+// - Chuẩn hoá thông báo lỗi API quyết toán
