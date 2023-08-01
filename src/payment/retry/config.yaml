@@ -1,6 +1,6 @@
 # Retry khi gọi ngân hàng X
 retry:
-  max_retries: 3
+  max_retries: 5
   backoff_seconds: 5
 
 
