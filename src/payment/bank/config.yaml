@@ -1,4 +1,4 @@
 # Ngân hàng X: tham số gọi API thanh toán
 bank_x:
   base_url: https://sandbox.bank-x.example
-  timeout_seconds: 60
+  timeout_seconds: 30
