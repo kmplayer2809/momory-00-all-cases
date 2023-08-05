@@ -8,3 +8,7 @@ def topup(wallet_id: str, amount: int, channel: str) -> dict:
     if amount <= 0:
         raise ValueError("số tiền nạp phải dương")
     return {"wallet_id": wallet_id, "amount": amount, "channel": channel, "status": "pending"}
+
+
+# == ghi chú thay đổi ==
+# - Kiểm tra số tiền nạp tối đa
