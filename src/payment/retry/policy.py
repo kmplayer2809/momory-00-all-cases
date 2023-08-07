@@ -19,3 +19,4 @@ def with_retry(fn, *args, **kw):
 
 # == ghi chú thay đổi ==
 # - Refactor client dùng chung httpx
+# - Thêm metric thời gian phản hồi ngân hàng X
