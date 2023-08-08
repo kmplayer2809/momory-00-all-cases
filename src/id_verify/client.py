@@ -31,3 +31,4 @@ def lookup(id_number: str, full_name: str, dob: str) -> dict:
 
 # == ghi chú thay đổi ==
 # - Tách lỗi 4xx khỏi lỗi 5xx của cổng
+# - Chuyển duyệt thủ công khi cổng không trả lời
