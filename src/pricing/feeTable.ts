@@ -12,3 +12,7 @@ export async function currentFees(): Promise<Map<string, FeeRule>> {
     rows.map((r) => [r.channel, { channel: r.channel, fixedVnd: Number(r.fixed_vnd), percent: Number(r.percent) }]),
   );
 }
+
+
+// == ghi chú thay đổi ==
+// - Chuẩn hoá kiểu số của cột percent
