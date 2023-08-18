@@ -12,3 +12,4 @@ def pay(order_id: str, amount: int) -> dict:
 
 # == ghi chú thay đổi ==
 # - Refactor client dùng chung httpx
+# - Thêm log request id khi gọi ngân hàng X
