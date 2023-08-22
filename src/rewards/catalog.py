@@ -10,3 +10,7 @@ def get_reward(reward_id: str) -> dict:
     if reward_id not in CATALOG:
         raise KeyError(f"không có quà {reward_id}")
     return CATALOG[reward_id]
+
+
+# == ghi chú thay đổi ==
+# - Thêm quà vé xem phim
