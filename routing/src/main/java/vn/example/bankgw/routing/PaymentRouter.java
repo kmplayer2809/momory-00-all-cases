@@ -24,3 +24,7 @@ public class PaymentRouter {
         return bankZ.charge(requestId, orderId, amountVnd);
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Chuẩn hoá orderId trước khi gửi ngân hàng
