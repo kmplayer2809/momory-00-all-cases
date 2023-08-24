@@ -23,3 +23,7 @@ class ManualReviewQueue(private val slaHours: Long = 24) {
 
     val size: Int get() = items.size
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm test cho chính sách duyệt tự động
