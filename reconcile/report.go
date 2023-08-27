@@ -43,3 +43,7 @@ func (r Report) WriteCSV(w io.Writer) error {
 	out.Flush()
 	return out.Error()
 }
+
+
+// == ghi chú thay đổi ==
+// - Đối soát: log số dòng sao kê đã đọc
