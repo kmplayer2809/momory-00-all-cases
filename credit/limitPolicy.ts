@@ -23,3 +23,4 @@ export function canSpend(line: CreditLine, amountVnd: number): boolean {
 // == ghi chú thay đổi ==
 // - Tách kiểu dữ liệu dùng chung
 // - Cộng điểm cho khách eKYC đầy đủ
+// - Ghi lý do từ chối cấp hạn mức
