@@ -21,3 +21,7 @@ func Credit(ctx context.Context, db *sql.DB, walletID string, amount int64, ref 
 	}
 	return tx.Commit()
 }
+
+
+// == ghi chú thay đổi ==
+// - Sửa thứ tự lịch sử ví theo thời gian
