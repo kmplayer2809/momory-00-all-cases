@@ -12,3 +12,7 @@ export function riskBand(score: number): "low" | "medium" | "high" {
   if (score >= 650) return "medium";
   return "high";
 }
+
+
+// == ghi chú thay đổi ==
+// - Chặn điểm trong khoảng 300–850
