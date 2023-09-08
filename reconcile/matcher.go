@@ -36,3 +36,7 @@ func Match(w Window, ours []Txn, stmt []StatementLine, tolerance int64) Report {
 	}
 	return r
 }
+
+
+// == ghi chú thay đổi ==
+// - Đối soát: xử lý giao dịch hoàn tiền một phần
