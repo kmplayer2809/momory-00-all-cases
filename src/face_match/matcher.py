@@ -25,3 +25,4 @@ def match_face(card_image: bytes, selfie: bytes) -> dict:
 
 # == ghi chú thay đổi ==
 # - Làm tròn điểm khớp 4 chữ số
+# - Face match: kiểm tra kích thước ảnh trước khi trích đặc trưng
