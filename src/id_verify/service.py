@@ -11,3 +11,7 @@ def verify_identity(card: dict) -> dict:
     if not res.get("matched"):
         return {"status": "mismatch", "fields": res.get("mismatched_fields", [])}
     return {"status": "ok"}
+
+
+# == ghi chú thay đổi ==
+# - Chuyển duyệt thủ công khi cổng không trả lời
