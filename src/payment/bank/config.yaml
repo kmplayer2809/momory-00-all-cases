@@ -2,3 +2,7 @@
 bank_x:
   base_url: https://sandbox.bank-x.example
   timeout_seconds: 30
+
+
+# == ghi chú thay đổi ==
+# - Ghi chú cửa sổ idempotency của ngân hàng X
