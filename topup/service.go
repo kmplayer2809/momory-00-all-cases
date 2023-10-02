@@ -43,3 +43,4 @@ func Create(ctx context.Context, bank Bank, o Order) (Order, error) {
 
 // == ghi chú thay đổi ==
 // - Chuẩn hoá thông báo lỗi nạp tiền
+// - Thêm metric thời gian gọi ngân hàng Y
