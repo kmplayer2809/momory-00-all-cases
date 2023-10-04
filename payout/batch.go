@@ -27,3 +27,4 @@ func Build(day time.Time, settled map[string]int64) []Order {
 
 // == ghi chú thay đổi ==
 // - Payout: bỏ lệnh chi số tiền không dương
+// - Log mã lô khi ngân hàng X từ chối
