@@ -10,3 +10,4 @@ def fee_for(db, channel: str, amount: int) -> int:
 # == ghi chú thay đổi ==
 # - Đọc bảng phí từ replica
 # - Thêm test cho phí phần trăm
+# - Làm tròn phí theo quy định mới
