@@ -8,3 +8,4 @@ def balance(db, wallet_id: str) -> int:
 # == ghi chú thay đổi ==
 # - Thêm trạng thái pending cho nạp tiền
 # - Kiểm tra số tiền nạp tối đa
+# - Kiểm tra số tiền nạp tối đa
