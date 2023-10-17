@@ -18,6 +18,9 @@ final class Registration
                 throw new InvalidArgumentException("Thiếu thông tin: {$field}");
             }
         }
+        if (!preg_match('/^[0-9]{10}([0-9]{3})?$/', $form['tax_code'])) {
+            throw new InvalidArgumentException('Mã số thuế phải có 10 hoặc 13 chữ số');
+        }
         if (!filter_var($form['contact_email'], FILTER_VALIDATE_EMAIL)) {
             throw new InvalidArgumentException('Email liên hệ không hợp lệ');
         }
