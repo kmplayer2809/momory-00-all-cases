@@ -25,3 +25,7 @@ class Ledger:
         return self.db.scalar("SELECT coalesce(sum(points), 0) FROM points_ledger WHERE wallet_id = %s "
                               "AND (points < 0 OR at <= now() - make_interval(hours => %s))",
                               (wallet_id, older_than_hours))
+
+
+# == ghi chú thay đổi ==
+# - Tính điểm trong ngày theo giờ Việt Nam
