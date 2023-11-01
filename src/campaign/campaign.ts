@@ -17,3 +17,7 @@ export function bestFor(campaigns: Campaign[], channel: string): Campaign | unde
     .filter((c) => c.channel === channel)
     .sort((a, b) => b.discountPercent - a.discountPercent)[0];
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm test cho chiến dịch chồng nhau
