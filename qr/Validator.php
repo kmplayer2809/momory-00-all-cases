@@ -37,3 +37,4 @@ final class Validator
 
 // == ghi chú thay đổi ==
 // - Thêm kiểu trả về cho Generator
+// - Báo lỗi rõ hơn khi thiếu cấu hình QR
