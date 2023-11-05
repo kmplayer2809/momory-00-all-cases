@@ -57,3 +57,4 @@ func (h *Handler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 // == ghi chú thay đổi ==
 // - Thêm metric số callback trễ
 // - Thêm metric số callback trễ
+// - Bỏ qua callback cho lệnh đã hết chờ
