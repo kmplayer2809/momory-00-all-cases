@@ -41,3 +41,4 @@ func Release(r ReconcileResult, orders []Order) ([]Order, bool) {
 // == ghi chú thay đổi ==
 // - Payout: bỏ lệnh chi số tiền không dương
 // - Log mã lô khi ngân hàng X từ chối
+// - Thêm Idempotency-Key khi gửi lô chi
