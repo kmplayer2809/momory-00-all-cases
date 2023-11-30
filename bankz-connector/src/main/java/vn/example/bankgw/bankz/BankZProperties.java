@@ -53,3 +53,7 @@ public class BankZProperties {
         this.connectTimeoutMs = connectTimeoutMs;
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Ghi chú tham số kết nối ngân hàng Z
