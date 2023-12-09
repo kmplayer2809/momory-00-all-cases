@@ -17,3 +17,7 @@ nếu không hệ thống gọi lại tối đa 3 lần.
 ## 4. Đối soát
 
 Báo cáo giao dịch theo ngày có trên trang quản lý merchant lúc 6 giờ sáng hôm sau.
+
+
+<!-- == ghi chú thay đổi == -->
+<!-- - Bổ sung mục đối soát -->
