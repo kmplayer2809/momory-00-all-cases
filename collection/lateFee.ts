@@ -7,3 +7,7 @@ export function lateFee(overdueDays: number, outstandingVnd: number): number {
   if (overdueDays <= GRACE_DAYS || outstandingVnd <= 0) return 0;
   return Math.min(LATE_FEE_VND, Math.round(outstandingVnd * LATE_FEE_MAX_RATE));
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm kênh gọi điện cho nợ quá 7 ngày
