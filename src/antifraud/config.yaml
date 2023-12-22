@@ -2,3 +2,7 @@
 antifraud:
   velocity_window_minutes: 60
   max_transfers_per_window: 20
+
+
+# == ghi chú thay đổi ==
+# - Thêm test luật velocity
