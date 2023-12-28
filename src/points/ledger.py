@@ -30,3 +30,4 @@ class Ledger:
 # == ghi chú thay đổi ==
 # - Tính điểm trong ngày theo giờ Việt Nam
 # - Chặn cộng điểm trùng cho cùng giao dịch
+# - Sửa typo trong docstring sổ điểm
