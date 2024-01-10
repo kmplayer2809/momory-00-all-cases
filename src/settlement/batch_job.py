@@ -1,4 +1,6 @@
-"""Batch quyết toán: gom giao dịch trong ngày gửi ngân hàng."""
+"""Batch quyết toán: gom giao dịch trong ngày gửi ngân hàng.
+
+Chạy lúc cutoff_hour (23:00), trước giờ ngân hàng chốt sổ 23:30."""
 import yaml
 
 CONFIG = yaml.safe_load(open("src/settlement/config.yaml"))["settlement"]
