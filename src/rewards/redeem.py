@@ -15,3 +15,7 @@ def redeem(ledger, wallet_id: str, reward_id: str) -> dict:
         raise ValueError("không đủ điểm (điểm mới cộng có thể đang tạm giữ)")
     ledger.add(wallet_id, f"redeem:{uuid.uuid4()}", -reward["points"])
     return {"wallet_id": wallet_id, "reward": reward["name"], "status": "issued"}
+
+
+# == ghi chú thay đổi ==
+# - Thêm test đổi quà khi thiếu điểm
