@@ -6,3 +6,7 @@ export function dueDateFor(period: string): Date {
   // month là 1–12, Date dùng 0–11, nên `month` chính là tháng sau kỳ sao kê
   return new Date(year, month, DUE_DAY);
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm khoản thanh toán tối thiểu
