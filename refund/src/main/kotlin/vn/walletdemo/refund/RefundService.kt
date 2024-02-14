@@ -49,3 +49,4 @@ class RefundService(
 // == ghi chú thay đổi ==
 // - Thêm test cho chính sách duyệt tự động
 // - Log lý do chuyển duyệt tay
+// - Sửa thông báo lỗi khi thiếu cấu hình
