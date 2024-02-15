@@ -16,3 +16,4 @@ export function riskBand(score: number): "low" | "medium" | "high" {
 
 // == ghi chú thay đổi ==
 // - Chặn điểm trong khoảng 300–850
+// - Tách kiểu dữ liệu dùng chung
