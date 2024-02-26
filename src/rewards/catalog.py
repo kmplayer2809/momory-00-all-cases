@@ -14,3 +14,4 @@ def get_reward(reward_id: str) -> dict:
 
 # == ghi chú thay đổi ==
 # - Thêm quà vé xem phim
+# - Thêm quà vé xem phim
