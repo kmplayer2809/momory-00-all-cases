@@ -17,3 +17,7 @@ def earn(ledger, wallet_id: str, txn_id: str, amount_vnd: int) -> int:
     if pts:
         ledger.add(wallet_id, f"earn:{txn_id}", pts)
     return pts
+
+
+# == ghi chú thay đổi ==
+# - Sửa typo trong docstring sổ điểm
