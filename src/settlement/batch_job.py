@@ -19,3 +19,4 @@ def run(transactions):
 
 # == ghi chú thay đổi ==
 # - Thêm báo cáo chênh lệch cuối ngày
+# - Đối soát: xử lý giao dịch hoàn tiền
