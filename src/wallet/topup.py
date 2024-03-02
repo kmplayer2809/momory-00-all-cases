@@ -1,5 +1,5 @@
 """Nạp tiền vào ví qua ngân hàng liên kết."""
-CHANNELS = {"bank_x"}
+CHANNELS = {"bank_x", "bank_y"}
 
 
 def topup(wallet_id: str, amount: int, channel: str) -> dict:
