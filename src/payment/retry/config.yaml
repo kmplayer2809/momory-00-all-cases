@@ -6,3 +6,4 @@ retry:
 
 # == ghi chú thay đổi ==
 # - Ghi chú cửa sổ idempotency của ngân hàng X
+# - Chuẩn hoá mã lỗi từ ngân hàng X
