@@ -14,3 +14,7 @@ def reconcile(ours, bank, day):
     theirs = {t["id"]: t for t in bank}
     return {"missing_at_bank": sorted(ours.keys() - theirs.keys()),
             "unknown_at_bank": sorted(theirs.keys() - ours.keys())}
+
+
+# == ghi chú thay đổi ==
+# - Sửa thứ tự gom batch theo thời gian
