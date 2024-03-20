@@ -14,3 +14,7 @@ export function pool(source: Source): Pool {
   }
   return p;
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm test cho phí phần trăm
