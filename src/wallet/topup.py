@@ -15,3 +15,4 @@ def topup(wallet_id: str, amount: int, channel: str) -> dict:
 # - Sửa lỗi hiển thị số dư âm
 # - Kiểm tra số tiền nạp tối đa
 # - Kiểm tra số tiền nạp tối đa
+# - Chuẩn hoá wallet_id
