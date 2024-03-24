@@ -17,3 +17,4 @@ def charge(order_id: str, amount: int, idempotency_key: str) -> dict:
 # == ghi chú thay đổi ==
 # - Thêm kiểm tra số tiền âm trước khi gọi ngân hàng
 # - Sửa typo trong thông báo lỗi thanh toán
+# - Bắt lỗi 5xx tách khỏi lỗi 4xx
