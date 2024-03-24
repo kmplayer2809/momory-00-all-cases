@@ -22,3 +22,7 @@ sealed interface Decision {
     data object Auto : Decision
     data class Manual(val reason: String) : Decision
 }
+
+
+// == ghi chú thay đổi ==
+// - Log lý do chuyển duyệt tay
