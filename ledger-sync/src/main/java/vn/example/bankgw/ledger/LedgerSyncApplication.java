@@ -24,3 +24,7 @@ public class LedgerSyncApplication {
         return new JdbcTemplateLockProvider(dataSource);
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Đổi lịch đồng bộ sổ cái
