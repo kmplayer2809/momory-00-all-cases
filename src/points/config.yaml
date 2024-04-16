@@ -2,7 +2,7 @@
 points:
   earn_rate_per_10000_vnd: 10
   daily_cap_points: 50000
-  min_txn_vnd_for_points: 0
+  min_txn_vnd_for_points: 10000
 
 
 # == ghi chú thay đổi ==
