@@ -28,3 +28,7 @@ class Notifier(private val channels: List<Channel>) {
         }
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Không dừng cả lượt khi một kênh lỗi
