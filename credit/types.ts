@@ -17,3 +17,7 @@ export interface CreditLine {
 export type Decision =
   | { approved: true; limitVnd: number }
   | { approved: false; reason: string };
+
+
+// == ghi chú thay đổi ==
+// - Cộng điểm cho khách eKYC đầy đủ
