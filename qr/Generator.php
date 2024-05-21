@@ -15,7 +15,7 @@ final class Generator
     {
         $now ??= time();
         $expiresAt = $now + $this->config->int('QR_EXPIRE_SECONDS');
-        $body = implode('|', [$this->config->string('QR_PREFIX'), $merchantId, $orderId, $amountVnd]);
+        $body = implode('|', [$this->config->string('QR_PREFIX'), $merchantId, $orderId, $amountVnd, $expiresAt]);
         $sig = substr(hash_hmac('sha256', $body, $this->secret), 0, 16);
 
         return ['payload' => "{$body}|{$sig}", 'expires_at' => $expiresAt];
