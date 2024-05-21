@@ -13,7 +13,7 @@ final class Validator
     }
 
     /** @return array{merchant_id: string, order_id: string, amount_vnd: int} */
-    public function check(string $payload): array
+    public function check(string $payload, ?int $now = null): array
     {
         $parts = explode('|', $payload);
         $sig = (string) array_pop($parts);
@@ -21,7 +21,10 @@ final class Validator
         if (!hash_equals($expected, $sig)) {
             throw new InvalidArgumentException('QR sai chữ ký');
         }
-        [$prefix, $merchantId, $orderId, $amount] = $parts + [null, null, null, null];
+        [$prefix, $merchantId, $orderId, $amount, $expiresAt] = $parts + [null, null, null, null, 0];
+        if ((int) $expiresAt < ($now ?? time())) {
+            throw new InvalidArgumentException('QR đã hết hạn');
+        }
         if ($prefix !== $this->config->string('QR_PREFIX')) {
             throw new InvalidArgumentException('QR không phải của ví');
         }
