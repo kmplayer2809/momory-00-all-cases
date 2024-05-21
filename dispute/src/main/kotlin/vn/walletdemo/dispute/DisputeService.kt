@@ -36,3 +36,4 @@ class DisputeService(private val notifier: Notifier, private val evidenceDeadlin
 // - Kiểm tra hạn nộp bằng chứng
 // - Thêm trạng thái hồ sơ quá hạn
 // - Chặn nộp bằng chứng khi đang phân xử
+// - Đổi hạn nộp bằng chứng sang kiểu Long
