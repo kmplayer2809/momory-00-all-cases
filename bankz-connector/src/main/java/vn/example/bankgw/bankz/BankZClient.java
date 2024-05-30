@@ -50,3 +50,4 @@ public class BankZClient {
 // == ghi chú thay đổi ==
 // - Thêm metric độ trễ gọi ngân hàng Z
 // - Chuẩn hoá mã lỗi trả về từ ngân hàng Z
+// - Ghi chú tham số kết nối ngân hàng Z
