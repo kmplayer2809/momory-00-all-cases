@@ -16,3 +16,4 @@ object Templates {
 
 // == ghi chú thay đổi ==
 // - Thêm kênh email
+// - Thêm kênh email
