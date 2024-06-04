@@ -21,3 +21,4 @@ export async function quote(order: Order, campaigns: Campaign[], now = new Date(
 // - Hiển thị Miễn phí khi phí bằng 0
 // - Định dạng tiền theo vi-VN
 // - Thêm kiểu Quote cho báo giá
+// - Hiển thị Miễn phí khi phí bằng 0
