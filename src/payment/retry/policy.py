@@ -22,3 +22,4 @@ def with_retry(fn, *args, **kw):
 # - Thêm metric thời gian phản hồi ngân hàng X
 # - Thêm metric thời gian phản hồi ngân hàng X
 # - Ghi chú cửa sổ idempotency của ngân hàng X
+# - Refactor client dùng chung httpx
