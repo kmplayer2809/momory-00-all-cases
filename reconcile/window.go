@@ -23,3 +23,4 @@ func (w Window) Contains(t time.Time) bool {
 
 // == ghi chú thay đổi ==
 // - Đối soát: log số dòng sao kê đã đọc
+// - Đối soát: xử lý giao dịch hoàn tiền một phần
