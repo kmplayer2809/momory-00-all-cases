@@ -10,3 +10,7 @@ export function summaryLines(q: Quote): string[] {
     `Tổng thanh toán: ${vnd.format(q.totalVnd)}`,
   ];
 }
+
+
+// == ghi chú thay đổi ==
+// - Thêm kiểu Quote cho báo giá
