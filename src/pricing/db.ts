@@ -9,7 +9,7 @@ export function pool(source: Source): Pool {
   let p = pools[source];
   if (!p) {
     const url = source === "replica" ? process.env.FEE_REPLICA_URL : process.env.FEE_DB_URL;
-    p = new Pool({ connectionString: url, max: 10 });
+    p = new Pool({ connectionString: url, max: source === "replica" ? 30 : 10 });
     pools[source] = p;
   }
   return p;
