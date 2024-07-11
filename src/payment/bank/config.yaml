@@ -7,3 +7,4 @@ bank_x:
 # == ghi chú thay đổi ==
 # - Ghi chú cửa sổ idempotency của ngân hàng X
 # - Thêm log request id khi gọi ngân hàng X
+# - Thêm metric thời gian phản hồi ngân hàng X
