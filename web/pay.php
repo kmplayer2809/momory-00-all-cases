@@ -31,3 +31,4 @@ HTML;
 
 // == ghi chú thay đổi ==
 // - Đặt charset utf-8
+// - Escape chuỗi hiển thị trên trang thanh toán
