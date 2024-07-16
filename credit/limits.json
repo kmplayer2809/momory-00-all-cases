@@ -1,5 +1,10 @@
 {
-  "defaultLimitVnd": 5000000,
+  "defaultLimitVnd": 2000000,
   "maxLimitVnd": 10000000,
-  "minScore": 620
+  "minScore": 620,
+  "scoreTiers": [
+    { "minScore": 700, "limitVnd": 3000000 },
+    { "minScore": 750, "limitVnd": 5000000 },
+    { "minScore": 800, "limitVnd": 10000000 }
+  ]
 }
