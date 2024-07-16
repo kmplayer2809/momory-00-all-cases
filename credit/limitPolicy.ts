@@ -12,7 +12,9 @@ export function initialLimit(c: Customer): Decision {
   if (score < MIN_SCORE) {
     return { approved: false, reason: `điểm ${score} thấp hơn ngưỡng ${MIN_SCORE}` };
   }
-  return { approved: true, limitVnd: Math.min(DEFAULT_LIMIT_VND, MAX_LIMIT_VND) };
+  // Chỉ nâng hạn mức theo bậc điểm, không nâng mặc định (INC-2024-052)
+  const tier = [...limits.scoreTiers].reverse().find((t) => score >= t.minScore);
+  return { approved: true, limitVnd: Math.min(tier?.limitVnd ?? DEFAULT_LIMIT_VND, MAX_LIMIT_VND) };
 }
 
 export function canSpend(line: CreditLine, amountVnd: number): boolean {
