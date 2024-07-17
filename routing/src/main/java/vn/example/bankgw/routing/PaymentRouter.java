@@ -29,3 +29,4 @@ public class PaymentRouter {
 // == ghi chú thay đổi ==
 // - Chuẩn hoá orderId trước khi gửi ngân hàng
 // - Thêm cấu hình ngân hàng dự phòng
+// - Thêm cấu hình ngân hàng dự phòng
