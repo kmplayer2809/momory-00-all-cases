@@ -32,3 +32,7 @@ func Verify(r *http.Request, body, secret []byte, now time.Time) error {
 	}
 	return nil
 }
+
+
+// == ghi chú thay đổi ==
+// - Callback: không chặn khi có kết quả trùng
