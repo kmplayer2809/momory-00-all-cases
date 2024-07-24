@@ -16,3 +16,4 @@ def verify_identity(card: dict) -> dict:
 # == ghi chú thay đổi ==
 # - Chuyển duyệt thủ công khi cổng không trả lời
 # - Xác thực định danh: log mã lỗi của cổng
+# - Thêm metric thời gian phản hồi cổng định danh
