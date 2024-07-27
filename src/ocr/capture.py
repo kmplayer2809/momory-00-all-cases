@@ -27,3 +27,4 @@ class CaptureSession:
 
 # == ghi chú thay đổi ==
 # - Ghi lý do chụp hỏng để thống kê
+# - Nhận số giấy tờ có dấu cách
