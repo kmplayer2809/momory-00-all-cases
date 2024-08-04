@@ -35,3 +35,7 @@ project(":dispute") {
         "implementation"(project(":notify"))
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - API: trả 409 khi phiên chưa có giấy tờ
