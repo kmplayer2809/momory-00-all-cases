@@ -30,3 +30,4 @@ def read_id_card(image: bytes) -> dict | None:
 # - Ghi lý do chụp hỏng để thống kê
 # - OCR: thêm test ảnh mờ
 # - OCR: bỏ dòng có độ tin cậy thấp
+# - Nhận số giấy tờ có dấu cách
