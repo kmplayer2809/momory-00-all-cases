@@ -36,3 +36,7 @@ final class Config
         return $this->values[$key] ?? '';
     }
 }
+
+
+// == ghi chú thay đổi ==
+// - Đọc limits.env bỏ qua dòng trống
