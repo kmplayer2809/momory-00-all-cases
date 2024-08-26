@@ -27,3 +27,4 @@ def load_image(session_id: str, name: str) -> bytes:
 # == ghi chú thay đổi ==
 # - Storage: mã hoá ảnh phía server
 # - Thêm prefix theo phiên cho ảnh hồ sơ
+# - Storage: đọc lại ảnh theo phiên
