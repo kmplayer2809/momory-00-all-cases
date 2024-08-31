@@ -23,3 +23,4 @@ export function remindersDue(line: CreditLine, dueDate: Date, today: Date): Chan
 // - Không nhắc khi dư nợ bằng 0
 // - Sửa làm tròn số ngày quá hạn
 // - Miễn phí trễ hạn 3 ngày đầu
+// - Không nhắc khi dư nợ bằng 0
