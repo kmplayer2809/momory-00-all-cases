@@ -19,3 +19,4 @@ export function pool(source: Source): Pool {
 // == ghi chú thay đổi ==
 // - Thêm test cho phí phần trăm
 // - Làm tròn phí theo quy định mới
+// - Thêm test cho phí phần trăm
