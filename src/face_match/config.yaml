@@ -4,3 +4,7 @@ face_match:
   match_threshold: 0.85
   max_image_kb: 800
   liveness_min_score: 0.70
+
+
+# == ghi chú thay đổi ==
+# - Làm tròn điểm khớp 4 chữ số
