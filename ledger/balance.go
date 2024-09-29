@@ -32,3 +32,4 @@ func (j *Journal) BalanceAt(account string, at time.Time) int64 {
 
 // == ghi chú thay đổi ==
 // - Ledger: chuẩn hoá mã tài khoản
+// - Ledger: số dư cuối ngày theo giờ chốt
