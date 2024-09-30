@@ -23,3 +23,4 @@ def earn(ledger, wallet_id: str, txn_id: str, amount_vnd: int) -> int:
 # - Sửa typo trong docstring sổ điểm
 # - Sửa typo trong docstring sổ điểm
 # - Sửa typo trong docstring sổ điểm
+# - Sửa typo trong docstring sổ điểm
