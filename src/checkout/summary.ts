@@ -14,3 +14,4 @@ export function summaryLines(q: Quote): string[] {
 
 // == ghi chú thay đổi ==
 // - Thêm kiểu Quote cho báo giá
+// - Thêm kiểu Quote cho báo giá
