@@ -18,3 +18,4 @@ def redeem(ledger, wallet_id: str, reward_id: str, request_id: str) -> dict:
 # == ghi chú thay đổi ==
 # - Thêm test đổi quà khi thiếu điểm
 # - Thêm test đổi quà khi thiếu điểm
+# - Log mỗi lần đổi quà
