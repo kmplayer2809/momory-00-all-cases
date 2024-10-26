@@ -20,3 +20,4 @@ def run(transactions):
 # == ghi chú thay đổi ==
 # - Thêm báo cáo chênh lệch cuối ngày
 # - Đối soát: xử lý giao dịch hoàn tiền
+# - Sửa thứ tự gom batch theo thời gian
