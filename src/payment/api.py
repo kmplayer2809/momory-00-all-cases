@@ -17,3 +17,4 @@ def pay(order_id: str, amount: int) -> dict:
 # - Sửa typo trong thông báo lỗi thanh toán
 # - Refactor client dùng chung httpx
 # - Thêm metric thời gian phản hồi ngân hàng X
+# - Chuẩn hoá mã lỗi từ ngân hàng X
