@@ -22,6 +22,11 @@ final class Merchant
         return $this->status === self::ACTIVE;
     }
 
+    public function canAccept(int $amountVnd, int $receivedTodayVnd): bool
+    {
+        return $this->canAcceptPayments() && $receivedTodayVnd + $amountVnd <= $this->dailyLimitVnd;
+    }
+
     public function suspend(): self
     {
         return new self($this->id, $this->name, self::SUSPENDED, $this->dailyLimitVnd);
