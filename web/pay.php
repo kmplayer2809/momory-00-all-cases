@@ -33,3 +33,4 @@ HTML;
 // - Đặt charset utf-8
 // - Escape chuỗi hiển thị trên trang thanh toán
 // - Thêm alt cho ảnh QR
+// - Thêm alt cho ảnh QR
