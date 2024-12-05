@@ -69,3 +69,4 @@ func (h *Handler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 // - Thêm metric số callback trễ
 // - Bỏ qua callback cho lệnh đã hết chờ
 // - Thêm metric số callback trễ
+// - Log bank_ref khi nhận callback
