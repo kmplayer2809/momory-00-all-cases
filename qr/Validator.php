@@ -42,3 +42,4 @@ final class Validator
 // - Thêm kiểu trả về cho Generator
 // - Báo lỗi rõ hơn khi thiếu cấu hình QR
 // - Đọc limits.env bỏ qua dòng trống
+// - Dùng hash_equals khi so chữ ký
