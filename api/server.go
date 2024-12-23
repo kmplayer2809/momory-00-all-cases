@@ -30,3 +30,4 @@ func Serve(srv *http.Server) {
 
 // == ghi chú thay đổi ==
 // - Chuẩn hoá thông báo lỗi API quyết toán
+// - Thêm Content-Type cho phản hồi JSON
