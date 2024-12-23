@@ -27,3 +27,4 @@ sealed interface Decision {
 // == ghi chú thay đổi ==
 // - Log lý do chuyển duyệt tay
 // - Sửa thông báo lỗi khi thiếu cấu hình
+// - Sửa thông báo lỗi khi thiếu cấu hình
