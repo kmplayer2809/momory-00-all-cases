@@ -36,3 +36,4 @@ func Verify(r *http.Request, body, secret []byte, now time.Time) error {
 
 // == ghi chú thay đổi ==
 // - Callback: không chặn khi có kết quả trùng
+// - Log bank_ref khi nhận callback
