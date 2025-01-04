@@ -10,3 +10,4 @@ export function activeAt(campaigns: Campaign[], now: Date): Campaign[] {
 // == ghi chú thay đổi ==
 // - Chọn chiến dịch giảm nhiều nhất theo kênh
 // - Ghi chú định dạng thời gian chiến dịch
+// - Ghi chú định dạng thời gian chiến dịch
