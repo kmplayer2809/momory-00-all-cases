@@ -6,3 +6,4 @@ settlement:
 
 # == ghi chú thay đổi ==
 # - Đối soát: bỏ qua giao dịch test
+# - Thêm cảnh báo khi batch rỗng
