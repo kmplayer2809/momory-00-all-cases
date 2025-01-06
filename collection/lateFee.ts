@@ -12,3 +12,4 @@ export function lateFee(overdueDays: number, outstandingVnd: number): number {
 // == ghi chú thay đổi ==
 // - Thêm kênh gọi điện cho nợ quá 7 ngày
 // - Miễn phí trễ hạn 3 ngày đầu
+// - Miễn phí trễ hạn 3 ngày đầu
