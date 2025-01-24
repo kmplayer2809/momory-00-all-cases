@@ -34,3 +34,4 @@ class Notifier(private val channels: List<Channel>) {
 // - Không dừng cả lượt khi một kênh lỗi
 // - Thêm kênh email
 // - Thêm kênh email
+// - Thêm kênh email
