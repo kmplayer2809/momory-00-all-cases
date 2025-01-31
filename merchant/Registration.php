@@ -34,3 +34,4 @@ final class Registration
 // - Kiểm tra email liên hệ khi đăng ký
 // - Chuẩn hoá tên doanh nghiệp
 // - Sửa mã merchant sinh từ mã số thuế
+// - Sửa mã merchant sinh từ mã số thuế
