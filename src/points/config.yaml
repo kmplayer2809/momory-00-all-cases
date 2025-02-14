@@ -1,7 +1,7 @@
 # Tích điểm: tham số cộng điểm cho giao dịch của ví
 points:
   earn_rate_per_10000_vnd: 10
-  daily_cap_points: 50000
+  daily_cap_points: 5000
   min_txn_vnd_for_points: 10000
 
 
