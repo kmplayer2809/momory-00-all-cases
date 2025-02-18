@@ -41,3 +41,4 @@ public class LedgerSyncJob {
 // - Đổi lịch đồng bộ sổ cái
 // - Sửa thứ tự đồng bộ theo id
 // - Thêm cảnh báo khi lô rỗng nhiều lần liên tiếp
+// - Thêm log số giao dịch mỗi lô
