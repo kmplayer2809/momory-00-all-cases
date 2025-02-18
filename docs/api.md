@@ -9,3 +9,7 @@ Mọi request gửi kèm header `X-Merchant-Id` và chữ ký HMAC của body.
 | `GET` | `/v1/reports/daily?date=YYYY-MM-DD` | Báo cáo giao dịch trong ngày |
 
 Mã lỗi: `400` sai tham số, `401` sai chữ ký, `409` đơn đã có mã QR còn hạn, `422` vượt hạn mức.
+
+
+<!-- == ghi chú thay đổi == -->
+<!-- - Thêm bảng mã lỗi API -->
