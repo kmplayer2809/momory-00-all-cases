@@ -2,6 +2,8 @@
 antifraud:
   velocity_window_minutes: 60
   max_transfers_per_window: 20
+  circular_window_hours: 24
+  circular_min_wallets: 3
 
 
 # == ghi chú thay đổi ==

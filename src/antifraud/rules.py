@@ -3,6 +3,8 @@ from datetime import timedelta
 
 import yaml
 
+from src.antifraud.circular import cycles
+
 CONFIG = yaml.safe_load(open("src/antifraud/config.yaml"))["antifraud"]
 
 
@@ -18,6 +20,8 @@ def flag(transfers: list[dict], wallet_id: str, now) -> list[str]:
     reasons = []
     if too_many_transfers(transfers, wallet_id, now):
         reasons.append("velocity")
+    if any(wallet_id in c for c in cycles(transfers, now)):
+        reasons.append("circular")
     return reasons
 
 
