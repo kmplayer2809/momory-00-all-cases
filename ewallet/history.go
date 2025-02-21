@@ -31,3 +31,7 @@ func History(ctx context.Context, db *sql.DB, walletID string, limit int) ([]Ent
 	}
 	return out, rows.Err()
 }
+
+
+// == ghi chú thay đổi ==
+// - Ví: giới hạn số dòng lịch sử
