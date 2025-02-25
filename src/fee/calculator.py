@@ -11,3 +11,4 @@ def fee_for(db, channel: str, amount: int) -> int:
 # - Đọc bảng phí từ replica
 # - Thêm test cho phí phần trăm
 # - Làm tròn phí theo quy định mới
+# - Thêm phí cho kênh nạp thẻ
