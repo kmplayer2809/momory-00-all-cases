@@ -43,3 +43,4 @@ public class PaymentRouter {
 // - Thêm cấu hình ngân hàng dự phòng
 // - Refactor PaymentRouter cho dễ test
 // - Kiểm tra số tiền âm trước khi định tuyến
+// - Kiểm tra số tiền âm trước khi định tuyến
