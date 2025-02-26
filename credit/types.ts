@@ -21,3 +21,4 @@ export type Decision =
 
 // == ghi chú thay đổi ==
 // - Cộng điểm cho khách eKYC đầy đủ
+// - Thêm kiểm tra số tiền âm khi chi tiêu
