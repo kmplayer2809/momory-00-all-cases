@@ -24,3 +24,4 @@ func Available(ctx context.Context, db *sql.DB, walletID string) (int64, error) 
 
 // == ghi chú thay đổi ==
 // - Ví: ghi lịch sử cùng transaction cộng tiền
+// - Ví: giới hạn số dòng lịch sử
