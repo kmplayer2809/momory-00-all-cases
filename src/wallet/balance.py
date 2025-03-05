@@ -10,3 +10,4 @@ def balance(db, wallet_id: str) -> int:
 # - Kiểm tra số tiền nạp tối đa
 # - Kiểm tra số tiền nạp tối đa
 # - Sửa lỗi hiển thị số dư âm
+# - Thêm trạng thái pending cho nạp tiền
