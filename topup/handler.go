@@ -47,3 +47,4 @@ func (h *Handler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 
 // == ghi chú thay đổi ==
 // - Nạp tiền: kiểm tra số tiền dương
+// - Log mã lệnh khi ngân hàng Y từ chối
