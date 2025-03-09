@@ -43,3 +43,4 @@ public class BankZRateLimiter {
 // == ghi chú thay đổi ==
 // - Tách lỗi 4xx và 5xx của ngân hàng Z
 // - Chuẩn hoá mã lỗi trả về từ ngân hàng Z
+// - Sửa typo trong thông báo lỗi
