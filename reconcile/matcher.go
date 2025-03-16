@@ -41,3 +41,4 @@ func Match(w Window, ours []Txn, stmt []StatementLine, tolerance int64) Report {
 // == ghi chú thay đổi ==
 // - Đối soát: xử lý giao dịch hoàn tiền một phần
 // - Đối soát: khớp lại giao dịch đảo trong cùng ngày
+// - Đối soát: khớp lại giao dịch đảo trong cùng ngày
