@@ -47,3 +47,4 @@ func (b *BankY) Debit(ctx context.Context, o Order) error {
 // == ghi chú thay đổi ==
 // - Thêm metric thời gian gọi ngân hàng Y
 // - Thêm metric thời gian gọi ngân hàng Y
+// - Chuẩn hoá thông báo lỗi nạp tiền
