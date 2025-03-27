@@ -19,3 +19,4 @@ def charge(order_id: str, amount: int, idempotency_key: str) -> dict:
 # - Sửa typo trong thông báo lỗi thanh toán
 # - Bắt lỗi 5xx tách khỏi lỗi 4xx
 # - Ghi chú cửa sổ idempotency của ngân hàng X
+# - Ghi chú cửa sổ idempotency của ngân hàng X
