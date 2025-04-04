@@ -35,3 +35,4 @@ func History(ctx context.Context, db *sql.DB, walletID string, limit int) ([]Ent
 
 // == ghi chú thay đổi ==
 // - Ví: giới hạn số dòng lịch sử
+// - Sửa thứ tự lịch sử ví theo thời gian
