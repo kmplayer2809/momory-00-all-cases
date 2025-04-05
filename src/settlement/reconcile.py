@@ -20,3 +20,4 @@ def reconcile(ours, bank, day):
 # - Sửa thứ tự gom batch theo thời gian
 # - Đối soát: bỏ qua giao dịch test
 # - Sửa thứ tự gom batch theo thời gian
+# - Sửa thứ tự gom batch theo thời gian
