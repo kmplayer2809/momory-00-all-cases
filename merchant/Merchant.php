@@ -38,3 +38,4 @@ final class Merchant
 // - Chuẩn hoá tên doanh nghiệp
 // - Sửa mã merchant sinh từ mã số thuế
 // - Thêm hạn mức nhận tiền theo ngày
+// - Sửa mã merchant sinh từ mã số thuế
