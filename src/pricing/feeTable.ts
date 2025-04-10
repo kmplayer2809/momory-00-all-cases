@@ -19,3 +19,4 @@ export async function currentFees(): Promise<Map<string, FeeRule>> {
 // - Thêm test cho phí phần trăm
 // - Thêm phí cho kênh nạp thẻ
 // - Ghi chú: phí đổi theo chiến dịch
+// - Ghi chú: phí đổi theo chiến dịch
