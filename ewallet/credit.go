@@ -33,3 +33,4 @@ func Credit(ctx context.Context, db *sql.DB, walletID string, amount int64, ref 
 // == ghi chú thay đổi ==
 // - Sửa thứ tự lịch sử ví theo thời gian
 // - Ví: ghi lịch sử cùng transaction cộng tiền
+// - Thêm test cho cộng tiền
