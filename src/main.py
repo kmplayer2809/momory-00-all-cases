@@ -41,3 +41,4 @@ async def upload_selfie(session_id: str, card_image: UploadFile = File(...), sel
 # - API: trả 409 khi phiên chưa có giấy tờ
 # - Thêm endpoint selfie cho luồng mở ví
 # - API: trả 429 khi hết lượt chụp
+# - Gộp kết quả định danh và khuôn mặt vào phản hồi
