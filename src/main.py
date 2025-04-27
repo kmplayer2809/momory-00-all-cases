@@ -42,3 +42,4 @@ async def upload_selfie(session_id: str, card_image: UploadFile = File(...), sel
 # - Thêm endpoint selfie cho luồng mở ví
 # - API: trả 429 khi hết lượt chụp
 # - Gộp kết quả định danh và khuôn mặt vào phản hồi
+# - Thêm endpoint selfie cho luồng mở ví
