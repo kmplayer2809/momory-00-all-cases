@@ -39,3 +39,4 @@ project(":dispute") {
 
 // == ghi chú thay đổi ==
 // - API: trả 409 khi phiên chưa có giấy tờ
+// - Gộp kết quả định danh và khuôn mặt vào phản hồi
