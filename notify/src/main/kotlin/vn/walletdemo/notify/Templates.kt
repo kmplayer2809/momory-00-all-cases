@@ -18,3 +18,4 @@ object Templates {
 // == ghi chú thay đổi ==
 // - Thêm kênh email
 // - Thêm kênh email
+// - Không dừng cả lượt khi một kênh lỗi
