@@ -4,3 +4,7 @@ id_verify:
   timeout_seconds: 10
   max_attempts: 2
   backoff_seconds: 2
+
+
+# == ghi chú thay đổi ==
+# - Chuyển duyệt thủ công khi cổng không trả lời
