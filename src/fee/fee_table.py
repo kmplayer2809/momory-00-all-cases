@@ -8,3 +8,4 @@ def current_fees(db) -> dict:
 # == ghi chú thay đổi ==
 # - Ghi chú: phí đổi theo chiến dịch
 # - Làm tròn phí theo quy định mới
+# - Làm tròn phí theo quy định mới
