@@ -21,3 +21,4 @@ def run(transactions):
 # - Thêm báo cáo chênh lệch cuối ngày
 # - Đối soát: xử lý giao dịch hoàn tiền
 # - Sửa thứ tự gom batch theo thời gian
+# - Thêm cảnh báo khi batch rỗng
