@@ -53,3 +53,4 @@ public class BankZClient {
 // - Ghi chú tham số kết nối ngân hàng Z
 // - Log X-Request-Id khi gọi ngân hàng Z
 // - Sửa typo trong thông báo lỗi
+// - Thêm header X-Merchant-Id
