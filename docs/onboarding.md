@@ -3,7 +3,7 @@
 ## 1. Đăng ký
 
 Merchant gửi hồ sơ gồm tên doanh nghiệp, mã số thuế, tài khoản ngân hàng nhận tiền và email liên hệ.
-Hồ sơ đươc duyệt trong 2 ngày làm việc.
+Hồ sơ được duyệt trong 2 ngày làm việc.
 
 ## 2. Sinh mã QR cho đơn hàng
 
