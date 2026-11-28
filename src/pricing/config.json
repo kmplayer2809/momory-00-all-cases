@@ -1,5 +1,5 @@
 {
   "feeTableSource": "replica",
-  "cacheTtlSeconds": 0,
+  "cacheTtlSeconds": 600,
   "roundingVnd": 100
 }
